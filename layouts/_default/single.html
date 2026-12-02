@@ -1,0 +1,37 @@
+{{ define "main" }}
+<main>
+  <article>
+    <div class="post-container">
+      <div class="post-content">
+        <div class="title">
+          <h1 class="title">{{ .Title }}</h1>
+          {{ if eq .Section "writing" }}
+          <div class="meta">
+            Posted on {{ dateFormat ":date_medium" .Date }}
+            {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }} · updated {{ dateFormat ":date_medium" .Lastmod }}{{ end }}
+            · {{ .ReadingTime }} min read
+          </div>
+          {{ if eq .Params.status "archived-2021" }}
+          <p class="archived-note">Archived post from 2021. Kept for the record; tools and versions may have changed.</p>
+          {{ end }}
+          {{ else if not .Lastmod.IsZero }}
+          <div class="meta">Last updated {{ dateFormat ":date_medium" .Lastmod }}</div>
+          {{ end }}
+        </div>
+        <section class="body">
+          {{ .Content }}
+        </section>
+        {{ with .Params.tags }}
+        <div class="post-tags">
+          <nav class="nav tags">
+            <ul class="tags">
+              {{ range . }}<li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a></li>{{ end }}
+            </ul>
+          </nav>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </article>
+</main>
+{{ end }}

@@ -1,0 +1,67 @@
+baseURL = "https://www.shwetashetye.com/"
+locale = "en-US"
+title = "Shweta Shetye"
+theme = "archie"
+copyright = "© Shweta Shetye"
+enableGitInfo = true   # real "last updated" dates from git history
+
+[pagination]
+  pagerSize = 10
+
+[markup.highlight]
+  style = "github"
+  noClasses = true
+
+[params]
+  mode = "auto"          # light/dark follows the visitor's system
+  useCDN = false
+  mainSections = ["writing"]
+  customcss = ["css/site.css"]
+  subtitle = "Content systems engineer. I build documentation that is linted, tested, and readable by both people and AI agents. [About](/about/) · [Resume](/resume/) · [Status](/status/)"
+
+[[params.social]]
+  name = "GitHub"
+  icon = "github"
+  url = "https://github.com/shweta345"
+
+
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  name = "Writing"
+  url = "/writing/"
+  weight = 2
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 3
+[[menu.main]]
+  name = "Resume"
+  url = "/resume/"
+  weight = 4
+[[menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 5
+
+# Machine-readable outputs: llms.txt and health.json are generated from the
+# same content as the HTML pages (templates in layouts/).
+[mediaTypes."text/plain"]
+  suffixes = ["txt"]
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.health]
+  mediaType = "application/json"
+  baseName = "health"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms", "health"]

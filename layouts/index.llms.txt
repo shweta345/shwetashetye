@@ -1,0 +1,15 @@
+# {{ site.Title }}
+
+> Content systems engineer. Documentation for enterprise software since 2006; today focused on docs-as-code, quality automation, and machine-readable content.
+
+This site is built with Hugo. Every change is checked by Vale (prose lint) and Playwright (end-to-end tests) in CI. Check results: {{ "health.json" | absURL }}
+
+## Profile
+{{ with site.GetPage "/about" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{ end }}{{ with site.GetPage "/resume" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{ end }}
+## Writing
+{{ range where site.RegularPages "Section" "writing" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}{{ if eq .Params.status "archived-2021" }} (archived){{ end }}
+{{ end }}
+## Optional
+- [Source code](https://github.com/shweta345/shwetashetye)
