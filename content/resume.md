@@ -3,8 +3,8 @@ title: "Resume"
 description: "Technical writer at Google (AlloyDB). API documentation, docs-as-code, and AI-assisted documentation workflows."
 ---
 
-**Shweta Shetye-Sabharwal**<br>
-Technical Writer · API Documentation · Docs-as-Code · AI-Assisted Documentation<br>
+**Shweta Shetye-Sabharwal**\
+Technical Writer · API Documentation · Docs-as-Code · AI-Assisted Documentation\
 Mumbai, India · [LinkedIn](https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/) · [GitHub](https://github.com/shweta345) · [Medium](https://medium.com/@shwetashetye)
 
 ## Summary
