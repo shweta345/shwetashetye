@@ -5,11 +5,9 @@ description: "Why falling documentation traffic doesn't mean docs matter less, a
 tags: ["documentation-metrics", "ai-search", "agent-skills", "content-strategy"]
 ---
 
-In almost every quarterly review lately, someone pulls up a traffic dashboard and asks why documentation or blog pageviews are dipping. The unspoken fear in the room is always the same: if developers just ask Cursor, Claude, or Google AI summaries for answers, do technical writers and content teams still matter?
+There was a time when any stakeholder would look at page views for a documentation page and call out the technical writing team to "optimize" for SEO. Perspectives might have changed, but dipping page views and the recent fact that developers are looking at Cursor, Claude, or Google AI summaries for answers, makes one wonder about whether technical writers and content teams still matter?
 
-If you have felt that knot in your stomach, you are not imagining the traffic shift. Leadership still measures content and docs by raw human pageviews, even though many of our best answers now get delivered inside an AI interface without a browser click.
-
-What I have learnt looking at the actual industry data is that lower pageviews do not mean lower reliance on official docs. Quite the opposite is happening.
+What I have learnt looking at the actual industry data is that lower pageviews do not mean lower reliance on official docs. Quite the opposite is happening:
 
 ## People still read your answers, through an AI intermediary
 
@@ -21,15 +19,13 @@ What I have learnt looking at the actual industry data is that lower pageviews d
 
 ## Three shifts worth making now
 
-Instead of defending old traffic charts, here are three practical shifts:
+What changes can you make now to bring forth measurable impact?
 
 1. **Retire raw pageviews as your sole KPI.** Pair human visits with AI bot logs (like `OAI-SearchBot` and `ClaudeBot`), citation spot-checks, and support ticket deflection so leadership sees the full picture.
 
 2. **Stop pouring hours into basic "What is X" intros.** Models summarize definitions for free. Spend your energy on versioned edge cases, regulated-industry constraints, failure modes, and tested code samples that AI cannot guess.
 
 3. **Package your docs for agents, not just browsers.** Tom Johnson on *I'd Rather Be Writing* [highlights the shift toward Agent Skills](https://idratherbewriting.com/blog/all-about-skills-intro). Agent Skills are structured Markdown instruction files (`SKILL.md`) that teach coding assistants how to apply your product rules accurately instead of hallucinating.
-
-How is your team updating how you measure documentation or content impact now that raw pageviews only tell half the story? I'd like to hear about it on [LinkedIn](https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/).
 
 ## Sources
 
