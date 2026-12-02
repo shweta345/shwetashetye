@@ -4,6 +4,7 @@ title = "Shweta Shetye"
 theme = "archie"
 copyright = "© Shweta Shetye"
 enableGitInfo = true   # real "last updated" dates from git history
+ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Markdown
 
 [pagination]
   pagerSize = 10

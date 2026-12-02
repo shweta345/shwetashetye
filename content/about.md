@@ -3,7 +3,7 @@ title: "About"
 description: "Who I am and how I work."
 ---
 
-I'm Shweta Shetye-Sabharwal, a technical writer at Google based in Mumbai. I lead documentation for AlloyDB AI, and before that I worked on Cloud Firestore and Cloud Bigtable.
+I'm Shweta Shetye, a technical writer at Google based in Mumbai. I lead documentation for AlloyDB AI, and before that I worked on Cloud Firestore and Cloud Bigtable.
 
 I've documented enterprise software since 2006, at Lionbridge, IBM, Protegrity, BrowserStack, and Google. The work has moved from DITA and structured authoring to docs-as-code and, more recently, AI-assisted documentation workflows. What hasn't changed is the fact that I test features hands-on before I document them, and I check every draft, mine or a model's, against how the product actually behaves.
 
