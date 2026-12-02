@@ -1,5 +1,5 @@
 ---
-title: "Docs pageviews are dipping. Reliance on docs isn't."
+title: "Docs page views are dipping. Reliance on docs isn't."
 date: "2026-12-01"
 description: "Why falling documentation traffic doesn't mean docs matter less, and three shifts for docs and content teams."
 tags: ["documentation-metrics", "ai-search", "agent-skills", "content-strategy"]
@@ -7,7 +7,7 @@ tags: ["documentation-metrics", "ai-search", "agent-skills", "content-strategy"]
 
 There was a time when any stakeholder would look at page views for a documentation page and call out the technical writing team to "optimize" for SEO. Perspectives might have changed, but dipping page views and the recent fact that developers are looking at Cursor, Claude, or Google AI summaries for answers makes one wonder whether technical writers and content teams still matter.
 
-What I have learnt looking at the actual industry data is that lower pageviews do not mean lower reliance on official docs. Quite the opposite is happening:
+What I have learnt looking at the actual industry data is that lower page views do not mean lower reliance on official docs. Quite the opposite is happening:
 
 ## People still read your answers, through an AI intermediary
 
@@ -21,7 +21,7 @@ What I have learnt looking at the actual industry data is that lower pageviews d
 
 What changes can you make now to bring forth measurable impact?
 
-1. **Retire raw pageviews as your sole KPI.** Pair human visits with AI bot logs (like `OAI-SearchBot` and `ClaudeBot`), citation spot-checks, and support ticket deflection so leadership sees the full picture.
+1. **Retire raw page views as your sole KPI.** Pair human visits with AI bot logs (like `OAI-SearchBot` and `ClaudeBot`), citation spot-checks, and support ticket deflection so leadership sees the full picture.
 
 2. **Stop pouring hours into basic "What is X" intros.** Models summarize definitions for free. Spend your energy on versioned edge cases, regulated-industry constraints, failure modes, and tested code samples that AI cannot guess.
 
