@@ -1,0 +1,6 @@
+{{- $h := hugo.Data.health | default (dict "generatedAt" "not yet run" "commit" "local" "status" "pending" "checks" slice) -}}
+{{- $pages := slice -}}
+{{- range site.RegularPages -}}
+  {{- $pages = $pages | append (dict "path" .RelPermalink "title" .Title "lastmod" (.Lastmod.Format "2006-01-02") "words" .WordCount) -}}
+{{- end -}}
+{{- dict "site" site.BaseURL "generatedAt" $h.generatedAt "commit" $h.commit "status" $h.status "checks" $h.checks "pages" $pages | jsonify (dict "indent" "  ") -}}

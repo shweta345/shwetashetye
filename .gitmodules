@@ -1,12 +1,3 @@
-[submodule "themes/themes/anubis"]
-	path = themes/themes/anubis
-	url = https://github.com/mitrichius/hugo-theme-anubis.git
-[submodule "themes/themes/casper-two"]
-	path = themes/themes/casper-two
-	url = https://github.com/eueung/hugo-casper-two.git
-[submodule "themes/casper-two"]
-	path = themes/casper-two
-	url = https://github.com/eueung/hugo-casper-two.git
-[submodule "themes/hugo-vitae"]
-	path = themes/hugo-vitae
-	url = https://github.com/datacobra/hugo-vitae.git
+[submodule "themes/archie"]
+	path = themes/archie
+	url = https://github.com/athul/archie.git

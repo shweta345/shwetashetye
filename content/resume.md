@@ -1,126 +1,83 @@
-+++
-author = "Shweta Shetye"
-date = "2020-01-10"
-description = ""
-#featured = "img/pic03.jpg"
-featuredalt = ""
-featuredpath = ""
-linktitle = ""
-title = "Resume"
-type = "resume"
+---
+title: "Resume"
+description: "Technical writer at Google (AlloyDB). API documentation, docs-as-code, and AI-assisted documentation workflows."
+---
 
-+++
+**Shweta Shetye**\
+Technical Writer · API Documentation · Docs-as-Code · AI-Assisted Documentation . Content Engineering\
+Mumbai, India · [Email](mailto:shweta.shetye@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/) · [GitHub](https://github.com/shweta345) · [Medium](https://medium.com/@shwetashetye)
 
-# Experience Profile
+## Summary
 
-Working as a Technical Writer since past 10 years, I have seen the industry evolve from being a very DITA-centric closed group of documentation experts to startups that don't want to wade through the details of DITA-OT and other integrations and want the results now!
+Technical writer with more than 10 years of experience documenting enterprise software, cloud databases, and developer APIs. At Google, I lead documentation for AlloyDB (previously Cloud Firestore and Cloud Bigtable) and build AI-assisted documentation workflows and Python automation that scale review and consistency checks. Previously, I managed a documentation team at BrowserStack and led writers at Protegrity. I advocate for users by stepping into the developer's shoes and documenting complex topics through careful research and hands-on testing.
 
-I am proud to have been part of the journey from XML editing and complex DITA publishing systems to understanding nuances of creating simple, collaborative, and faster to market documentation setups.
+## Experience
 
-# Career Snapshot
+### Technical Writer · Google
+*January 2023–present*
 
-+ Objective-driven professional with over 11+ years of experience in user documentation, content authoring, editing user    
-  documentation, and user context creation.
-+ Created technical documentation sets for hardware and software products including Operating manuals, User Interface (UI)   
-  documentation, Troubleshooting guides, End user documentation, Technical specifications, Release notes, etc. for customers across the globe, with adherence to the Documentation Development Life Cycle (DDLC)
-+ Liaising with product development teams, stakeholders and end users in international locations to understand the product, 
-  establish documentation requirements, and gather information.
-+ Domain knowledge for industries – Data Security, Telecom, SOA, Banking, Healthcare.
-+ Familiarity using Linux platform, network protocols, Amazon S3, Google Cloud Platform (GCP, Microsoft Azure, NFS/CIFS and 
-  related product terminology.
-+ Following Agile principles through JIRA, DDLC, Rational Team Concert (RTC), and other process tools.
-+ Familiarity in using content authoring tools such as Arbortext Epic, XMLMind, Oxygen Editor, Microsoft Office Suite, and 
-  Markdown.
-+ Familiar with DITA methodology.
-+ Familiarity using content management systems such as Vasont, Perforce, SVN, RTC, and GIT.
-+ Familiarity building websites using Sphinx and ReadtheDocs.
-+ Excellent people skills that are non-negotiable when you are a technical writer.
+- Built AI-assisted documentation workflows using Agents.md and Skills.md to automate content-structure generation and consistency checks, including skills for generative engine optimization (GEO) citations, editorial review, and content strategy.
+- Developed a technical editor review tool using Gemini CLI and FastMCP that automates style analysis, reducing manual review time and improving readability.
+- Led end-to-end documentation strategy for AlloyDB, and earlier for the NoSQL databases Cloud Firestore and Cloud Bigtable (one year), using AI tools to keep deep technical content accurate.
+- Researched complex database features and validated them through hands-on testing and code samples before documenting them.
+- Reviewed AI-generated drafts against product behavior and source material to verify technical accuracy before publication.
+- Partnered with engineering and Google Developer Advocacy teams to plan, scope, and review documentation for developers.
+- Used Python automation to find gaps in documentation and code samples, creating a unified customer experience across Google Cloud product lines.
+- Contributed to the Cloud Firestore samples repository on GitHub.
+- Represented AlloyDB at Google Cloud Next (2025 and 2026), AlloyDB AI Day, and Google developer events.
+- Authored three codelabs and published articles on Medium for Google.
 
-# Professional Experience
+### Manager, Technical Writing · BrowserStack
+*June 2021–January 2023*
 
-![alt text](/img/main/prot.png "Protegrity")
+- Managed a team of five writers while writing for the Automate and App Automate product lines.
+- Wrote Selenium-based code samples and designed onboarding journeys for new users.
+- Established documentation guidelines and a framework for self-serve content creation.
+- Applied the ADDIE framework (Analysis, Design, Development, Implementation, Evaluation) to build learning journey maps and authoring guidelines for the Developer Relations team.
 
-SEPTEMBER 2015 – PRESENT
+### Senior Technical Writer · Protegrity
+*September 2015–June 2021*
 
-SENIOR TECHNICAL WRITER, PROTEGRITY USA, MUMBAI
+- Led a team of two writers for the Data Security Gateway (DSG) product line, providing editorial reviews and technical mentoring.
+- Documented REST APIs using Swagger and Postman, including Postman collections for developers.
+- Helped convert legacy Word documents into structured DITA content.
 
-Maintain and organize documentation for Protegrity Documentation Suite with a special focus on DSG component of the product.
-Contribute to restructuring, optimizing, and improving the core product documentation set.
-Responsible for editorial review for documentation generated by other writers.
-Contributing to blue wash (initialization of DITA efforts) to convert legacy word documents to DITA.
-Participate in the day-to-day Agile processes and scrum work assigned as part of the release planning.
-Performing UAT (limited to reviewing tooltips and errors for DSG).
-Mentoring junior writers to write better and help them develop their technical writing skills.
+### Consultant Technical Writer and Editor · Curious Mumma
+*April 2014–September 2015*
 
-APRIL 2014 – SEPTEMBER 2015
+- Managed content strategy and editing for a parenting blog, working as a contractor through Elance (rated 4.6/5.0).
+- Wrote technical documentation for healthcare, Joomla, and WooCommerce applications.
 
-CONSULTANT TECHNICAL WRITER/EDITOR, CURIOUSMUMMA.COM, MUMBAI
+### Senior Information Developer · IBM
+*June 2008–March 2014*
 
-Project Overview:
+- Managed information development for the Business Process Manager (BPM) India team, producing guides, technotes, and release notes in Arbortext Editor.
+- Coordinated localization and translation vendors for global content distribution.
 
-Working on multiple projects ranging from creating technical documentation for web applications, mobile applications to proof reading reports. As part of Curiousmumma, managing the content selection and editing every blog that goes on the site.
+### Technical Writer · Lionbridge
+*November 2006–June 2008*
 
-Consultant Technical Writer
+- Wrote user guides for HP iPAQ handsets and accessories using Arbortext Editor and Adobe FrameMaker.
 
-Worked as a contractor on Elance.com with a rating of 4.6/5.0. Link can be provided on request.
-Created documentation for healthcare applications, Joomla applications, and WooCommerce applications. Links can be provided on request.
-Edited reports for MBA students
-Successfully was part of the Udemy writer group. Technical articles written for Udemy can be found at https://www.udemy.com/blog/author/shweta_shetye.
+## Selected publications and codelabs
 
-Editor-Curiousmumma.com
+- [Patent Search with Spanner and Gemini](https://codelabs.developers.google.com/patent-search-spanner-gemini) (codelab)
+- [Polyglot Cross-Cloud Retail](https://codelabs.developers.google.com/next26/polyglot-cross-cloud-retail) (codelab, Google Cloud Next 2026)
+- [Smart Stylist App](https://codelabs.developers.google.com/smart-stylist-app) (codelab, Google Cloud Next 2025)
+- [Medium articles for Google](https://medium.com/@shwetashetye)
 
-Conceptualized and started parenting blog in April 2014.
-Written more than 100 articles spread over the course of a year.
-Established FB page likes of 745 and Twitter following of 212 with social media engagement.
-Daily viewership of 200 views.
-Have been involved in content strategy, marketing strategy and publicity related decisions for the blog.
-Expert at using WordPress as a CMS.
+## Skills
 
-![alt text](/img/main/ibm.png "IBM India")
+| Area | Skills |
+|---|---|
+| Technical writing | API and REST API documentation, developer documentation, DITA, user guides, product documentation, release notes, UX writing, content strategy, localization, hands-on feature testing |
+| AI and automation | AI-assisted documentation workflows, prompt engineering, Agents.md, Skills.md, FastMCP, Gemini CLI, AI output review and accuracy validation |
+| Docs-as-code | GitHub, GitHub Actions (CI/CD), static site generators, Markdown, automated style analysis |
+| API and authoring tools | Swagger, Postman, Arbortext Editor, Adobe FrameMaker, XML/DITA |
+| Languages | Python (automation, scripting), Node.js, Markdown, XML |
+| Domains | Cloud, databases (including NoSQL), healthcare, insurance, banking, security, service-oriented architecture (SOA) |
 
-JUNE 2008 – MARCH 2014
+## Education
 
-SENIOR INFORMATION DEVELOPER, IBM INDIA PVT LTD, MUMBAI
-
-Managing information development requirements for the BPM India team, which includes creating documentation, technotes, and release notes.
-
-Information Development Activities –
-
-Creating technical documents such as development guides, how-to guides, installation guides, and release notes using Arbortext Editor.
-Working on internal DCF tool to create Frequently Asked Questions (FAQ) document for WebSphere Industry Content Packs.
-Reviewing documents using integrated Acrocheck tool and in MS Word for technical accuracy and grammatical errors.
-Using the internal iDOC online reviewing tool for maintaining review comments.
-Localization Activities –
-
-Responsible for using IBM IDWB internal tool for packaging translation Information units and shipping them for translation.
-Responsible for communication with translation vendors and communicating via TCT internal IBM communication tool with translators.
-Co-ordinate with translation leads for different countries for timely return of translated content and organization of these IUs.
-Estimate the word counts and difference in word counts for the IUs sent for translation.
-Project Management Activities –
-
-Project scoping and requirement based work estimations.
-Project timelines definitions and tracking in internal tracking tool Rational Team Concert.
-Tracking of project related issues via internal issue tracking tool, JIRA.
-Using RTC for effective line items and task time lines definitions.
-Gathering requirements based on work items and providing required time lines.
-Innovation and others –
-
-Was part of internal Mind mapping tool project named Mindsearch
-Part of the internal IBM social media group BlueIQ and responsible for spreading awareness about the social collaboration tools in IBM under Lotus. Under this, mentored Dr. Gopal PonnaniKrishnan in collaboration with another colleague.
-
-![alt text](/img/main/lb.png "LionBridge")
-
-NOV 2006 – JUNE 2008
-
-SENIOR SPECIALIST, LIONBRIDGE
-
-Responsible for creating user guides for HP iPAQ handsets using Arbortext Editor. Also, worked on creation of multiple guides for different HP iPAQ accessories using Adobe FrameMaker (unstructured).
-
-Worked on Adobe Acrobat Pitstop plug-in to edit PDF documents and modify them by adding crop marks, graphics, color variations, etc.
-Work in co-ordination with Localization team (generation of part number and maintaining a link between writing and localization) Interaction with clients on a day to day basis and worked as an acting Team lead.
-
-# Education
-
-JUNE 2005 BTECH, MUMBAI UNIVERSITY Major: Electronics and Telecommunication
-
-JUNE 2002 DIPLOMA, GOVERNMENT POLYTECHNIC MUMBAI Major: Industrial Electronics
+- **Bachelor of Engineering, Electronics and Telecommunications**, Mumbai University, 2002–2005
+- **Diploma in Engineering, Industrial Electronics**, Government Polytechnic, Mumbai, 1999–2002

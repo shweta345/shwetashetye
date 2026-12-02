@@ -1,0 +1,15 @@
+# {{ site.Title }}
+
+> Shweta Shetye: technical writer at Google, leading AlloyDB AI documentation (previously Cloud Firestore and Cloud Bigtable). Documenting enterprise software since 2006; focused on API documentation, docs-as-code, and AI-assisted documentation workflows.
+
+This site is built with Hugo. Every change is checked by Vale (prose lint) and Playwright (end-to-end tests) in CI. Check results: {{ "health.json" | absURL }}
+
+## Profile
+{{ with site.GetPage "/about" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{ end }}{{ with site.GetPage "/resume" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{ end }}
+## Writing
+{{ range where site.RegularPages "Section" "writing" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}{{ if eq .Params.status "archived-2021" }} (archived){{ end }}
+{{ end }}
+## Optional
+- [Source code](https://github.com/shweta345/shwetashetye)

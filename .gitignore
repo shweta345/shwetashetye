@@ -1,0 +1,11 @@
+public/
+resources/_gen/
+.hugo_build.lock
+.bin/
+.vale-results.json
+node_modules/
+test-results/
+playwright-report/
+.DS_Store
+data/health.json
+.netlify
