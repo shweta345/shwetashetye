@@ -30,6 +30,7 @@ commit="${COMMIT_REF:-$(git rev-parse HEAD)}"
 status="ok"; [ "$errors" -gt 0 ] && status="fail"
 
 # 3. Record results for the status page and /health.json.
+mkdir -p data
 cat > data/health.json <<JSON
 {
   "generatedAt": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
