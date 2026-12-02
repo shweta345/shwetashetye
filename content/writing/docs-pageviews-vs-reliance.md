@@ -5,7 +5,7 @@ description: "Why falling documentation traffic doesn't mean docs matter less, a
 tags: ["documentation-metrics", "ai-search", "agent-skills", "content-strategy"]
 ---
 
-There was a time when any stakeholder would look at page views for a documentation page and call out the technical writing team to "optimize" for SEO. Perspectives might have changed, but dipping page views and the recent fact that developers are looking at Cursor, Claude, or Google AI summaries for answers, makes one wonder about whether technical writers and content teams still matter?
+There was a time when any stakeholder would look at page views for a documentation page and call out the technical writing team to "optimize" for SEO. Perspectives might have changed, but dipping page views and the recent fact that developers are looking at Cursor, Claude, or Google AI summaries for answers makes one wonder whether technical writers and content teams still matter.
 
 What I have learnt looking at the actual industry data is that lower pageviews do not mean lower reliance on official docs. Quite the opposite is happening:
 
