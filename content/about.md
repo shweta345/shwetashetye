@@ -17,4 +17,8 @@ Things I work on:
 
 This site follows the same practices. Every change runs through Vale and Playwright checks in CI, and Vale errors stop a deploy. The site publishes [llms.txt](/llms.txt) for language models and [health.json](/health.json) with its own check results, which the [status page](/status/) shows.
 
+## Get in touch
+
+Email me at [`shweta.shetye@gmail.com`](mailto:shweta.shetye@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/).
+
 Source: [github.com/shweta345/shwetashetye](https://github.com/shweta345/shwetashetye)
