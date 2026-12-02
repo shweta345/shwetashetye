@@ -31,3 +31,4 @@ Gemini
 Spanner
 WooCommerce
 Mumma
+[Pp]ageviews

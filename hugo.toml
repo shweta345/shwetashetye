@@ -17,7 +17,7 @@ enableGitInfo = true   # real "last updated" dates from git history
   useCDN = false
   mainSections = ["writing"]
   customcss = ["css/site.css"]
-  subtitle = "Technical writer at Google (AlloyDB). API documentation, docs-as-code, and AI-assisted documentation workflows. [About](/about/) · [Resume](/resume/) · [Status](/status/)"
+  subtitle = "Technical writer. API documentation, docs-as-code, content engineering, and AI-assisted documentation workflows. "
 
 [[params.social]]
   name = "GitHub"
