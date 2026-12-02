@@ -6,7 +6,7 @@ Hugo site using the [Archie](https://github.com/athul/archie) theme, deployed on
 
 ```sh
 git submodule update --init   # fetch the theme
-hugo server                   # preview at http://localhost:1313
+hugo server --renderToMemory  # preview at http://localhost:1313
 bash scripts/build.sh         # Vale + build, same as Vercel
 npm install && npx playwright test   # end-to-end tests against ./public
 ```
