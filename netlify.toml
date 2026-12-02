@@ -1,0 +1,25 @@
+# Netlify build settings. Vale runs first; any Vale error stops the deploy.
+[build]
+  command = "bash scripts/build.sh"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.171.0"
+
+# Previews use their own URL, so CSS and links work on the preview site.
+[context.deploy-preview]
+  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL bash scripts/build.sh"
+
+[context.branch-deploy]
+  command = "HUGO_BASEURL=$DEPLOY_PRIME_URL bash scripts/build.sh"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/health.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

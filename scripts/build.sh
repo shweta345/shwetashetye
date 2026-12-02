@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Build script used by Vercel (and locally): lint, record results, build.
+# Build script used by Netlify (and locally): lint, record results, build.
 # Writes data/health.json so the site can report on its own checks.
 set -euo pipefail
 
 VALE_VERSION="3.29.0"
 HUGO="${HUGO:-hugo}"
 
-# Full git history gives accurate "last updated" dates (Vercel clones shallow).
+# Full git history gives accurate "last updated" dates (Netlify clones shallow).
 git fetch --unshallow --quiet 2>/dev/null || true
 
-# 1. Get Vale if it isn't installed (Vercel's build image doesn't include it).
+# 1. Get Vale if it isn't installed (the Netlify build image does not include it).
 if ! command -v vale >/dev/null 2>&1; then
   mkdir -p .bin
   case "$(uname -s)" in
@@ -26,7 +26,7 @@ vale --output=JSON content > .vale-results.json || true
 read -r errors warnings suggestions <<< "$(python3 scripts/vale_counts.py)"
 vale_result="${errors} errors, ${warnings} warnings, ${suggestions} suggestions"
 
-commit="${VERCEL_GIT_COMMIT_SHA:-$(git rev-parse HEAD)}"
+commit="${COMMIT_REF:-$(git rev-parse HEAD)}"
 status="ok"; [ "$errors" -gt 0 ] && status="fail"
 
 # 3. Record results for the status page and /health.json.
