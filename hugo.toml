@@ -17,12 +17,27 @@ enableGitInfo = true   # real "last updated" dates from git history
   useCDN = false
   mainSections = ["writing"]
   customcss = ["css/site.css"]
-  subtitle = "Content systems engineer. I build documentation that is linted, tested, and readable by both people and AI agents. [About](/about/) · [Resume](/resume/) · [Status](/status/)"
+  subtitle = "Technical writer at Google (AlloyDB). API documentation, docs-as-code, and AI-assisted documentation workflows. [About](/about/) · [Resume](/resume/) · [Status](/status/)"
 
 [[params.social]]
   name = "GitHub"
   icon = "github"
-  url = "https://github.com/shweta345"
+  url = "https://github.com/shweta345?tab=repositories"
+
+[[params.social]]
+  name = "LinkedIn"
+  icon = "linkedin"
+  url = "https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/"
+
+[[params.social]]
+  name = "X"
+  icon = "twitter"
+  url = "https://x.com/curiousmumma"
+
+[[params.social]]
+  name = "Medium"
+  icon = "book-open"
+  url = "https://medium.com/@shwetashetye"
 
 
 [[menu.main]]
