@@ -4,7 +4,7 @@ description: "Technical writer at Google (AlloyDB). API documentation, docs-as-c
 ---
 
 **Shweta Shetye**\
-Technical Writer · API Documentation · Docs-as-Code · AI-Assisted Documentation . Content Engineering\
+Technical Writer · API Documentation · Docs-as-Code · AI-Assisted Documentation · Content Engineering\
 Mumbai, India · [Email](mailto:shweta.shetye@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shweta-shetye-sabharwal-a669105/) · [GitHub](https://github.com/shweta345) · [Medium](https://medium.com/@shwetashetye)
 
 ## Summary
