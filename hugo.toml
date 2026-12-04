@@ -63,9 +63,13 @@ ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Ma
   url = "/resume/"
   weight = 4
 [[menu.main]]
+  name = "Talks"
+  url = "/talks/"
+  weight = 5
+[[menu.main]]
   name = "Search"
   url = "/search/"
-  weight = 5
+  weight = 6
 
 # Machine-readable outputs: llms.txt and health.json are generated from the
 # same content as the HTML pages (templates in layouts/).

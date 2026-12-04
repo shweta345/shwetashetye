@@ -7,6 +7,7 @@ This site is built with Hugo. Every change is checked by Vale (prose lint) and P
 ## Profile
 {{ with site.GetPage "/about" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 {{ end }}{{ with site.GetPage "/resume" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{ end }}{{ with site.GetPage "/talks" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 {{ end }}
 ## Writing
 {{ range where site.RegularPages "Section" "writing" }}- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}{{ if eq .Params.status "archived-2021" }} (archived){{ end }}
