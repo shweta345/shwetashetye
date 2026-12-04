@@ -27,8 +27,12 @@ If you must try something out of this list, let it be Dachary's `afdocs` CLI on 
 
 ## Sources
 
-- <!-- vale Google.Spacing = NO -->Answer.AI<!-- vale Google.Spacing = YES -->: [llms-txt](https://github.com/AnswerDotAI/llms-txt) (GitHub)
+<!-- vale Google.Spacing = NO -->
+
+- Answer.AI: [llms-txt](https://github.com/AnswerDotAI/llms-txt) (GitHub)
 - Dachary Carey: [afdocs](https://github.com/agent-ecosystem/afdocs) (GitHub)
 - Microsoft: [markitdown](https://github.com/microsoft/markitdown) (GitHub)
 - Jina AI: [reader](https://github.com/jina-ai/reader) (GitHub)
 - Firecrawl: [firecrawl](https://github.com/mendableai/firecrawl) (GitHub)
+
+<!-- vale Google.Spacing = YES -->

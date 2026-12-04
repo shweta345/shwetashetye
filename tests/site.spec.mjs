@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-const pages = ["/", "/writing/", "/about/", "/resume/", "/status/", "/search/"];
+const pages = ["/", "/writing/", "/about/", "/resume/", "/status/", "/search/", "/talks/"];
 
 for (const path of pages) {
   test(`${path} loads with a title`, async ({ page }) => {
