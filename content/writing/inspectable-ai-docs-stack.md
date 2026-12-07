@@ -1,5 +1,5 @@
 ---
-title: "5 open-source tools turning production documentation into an inspectable AI stack"
+title: "Open-source tools turning production documentation into an inspectable AI stack"
 date: "2026-12-07"
 description: "Five open-source GitHub projects that bring version-safe retrieval, zero-cluster tutorials, MCP servers, staging QA, and prompt logging to production docs."
 tags: ["ai-docs", "mcp", "pgvector", "docs-as-code"]
