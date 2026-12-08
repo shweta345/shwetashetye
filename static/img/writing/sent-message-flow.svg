@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="456" viewBox="0 0 1128 456" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">How Sent delivers a login verification code across two countries</title>
+  <desc id="flow-desc">Material Design workflow diagram showing Your application making one send request to Sent, Sent matching Ana in Sao Paulo to WhatsApp with an automatic SMS backup if offline and matching David in Chicago to RCS or SMS, and returning live delivery confirmation via Webhook and Dashboard.</desc>
+
+  <defs>
+    <style>
+      .font-sans {
+        font-family: 'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+    </style>
+
+    <filter id="m3-elev-1" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#1F1F1F" flood-opacity="0.07" />
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1F1F1F" flood-opacity="0.04" />
+    </filter>
+
+    <filter id="m3-elev-primary" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#0B57D0" flood-opacity="0.10" />
+    </filter>
+
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1A73E8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#188038" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B06000" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7627BB" />
+    </marker>
+  </defs>
+
+  <!-- Material 3 Surface Container Lowest -->
+  <rect x="1" y="1" width="1126" height="454" rx="16" fill="#F8FAFD" stroke="#DFE3EB" stroke-width="1.5" />
+
+  <!-- Title -->
+  <text x="36" y="38" class="font-sans" font-size="17" font-weight="600" fill="#1F1F1F">Sending a login verification code across two countries</text>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 1: YOUR APPLICATION                                              -->
+  <!-- ======================================================================= -->
+  <g filter="url(#m3-elev-1)">
+    <rect x="36" y="68" width="176" height="256" rx="12" fill="#FFFFFF" stroke="#C4C7C5" stroke-width="1.5" />
+  </g>
+  <rect x="54" y="86" width="36" height="36" rx="9" fill="#E8F0FE" />
+  <path d="M65 98h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H65a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm1.5 3.5 2.5 2-2.5 2m4.5 0h3.5" fill="none" stroke="#1967D2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="54" y="148" class="font-sans" font-size="15" font-weight="600" fill="#1F1F1F">Your application</text>
+
+  <rect x="52" y="168" width="144" height="46" rx="8" fill="#F8FAFD" stroke="#DFE3EB" stroke-width="1" />
+  <text x="64" y="187" class="font-sans" font-size="12" fill="#5F6368">Template</text>
+  <text x="64" y="204" class="font-sans" font-size="12.5" font-weight="600" fill="#1F1F1F">Login verification</text>
+
+  <rect x="52" y="256" width="144" height="50" rx="8" fill="#F3F5F8" stroke="#DFE3EB" stroke-width="1" />
+  <text x="64" y="277" class="font-sans" font-size="12" font-weight="600" fill="#444746">Webhook &amp;</text>
+  <text x="64" y="294" class="font-sans" font-size="12" font-weight="600" fill="#444746">Dashboard log</text>
+
+  <!-- ======================================================================= -->
+  <!-- STEP 1: ONE SEND REQUEST                                                -->
+  <!-- ======================================================================= -->
+  <line x1="212" y1="196" x2="402" y2="196" stroke="#1A73E8" stroke-width="2" marker-end="url(#arrow-blue)" />
+  <rect x="222" y="152" width="172" height="30" rx="15" fill="#E8F0FE" stroke="#A8C7FA" stroke-width="1" />
+  <circle cx="238" cy="167" r="10" fill="#1A73E8" />
+  <text x="238" y="171" text-anchor="middle" class="font-sans" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="256" y="171" class="font-sans" font-size="12.5" font-weight="600" fill="#0B57D0">One send request</text>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 2: SENT                                                          -->
+  <!-- ======================================================================= -->
+  <g filter="url(#m3-elev-primary)">
+    <rect x="404" y="68" width="264" height="256" rx="16" fill="#EDF2FA" stroke="#1A73E8" stroke-width="2" />
+  </g>
+  <rect x="424" y="86" width="34" height="34" rx="9" fill="#1A73E8" />
+  <circle cx="435" cy="103" r="2.8" fill="#FFFFFF" />
+  <circle cx="447" cy="96" r="2.6" fill="#FFFFFF" />
+  <circle cx="447" cy="110" r="2.6" fill="#FFFFFF" />
+  <path d="M437.5 101.5 L444.5 97.5 M437.5 104.5 L444.5 108.5" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" />
+  <text x="468" y="109" class="font-sans" font-size="16" font-weight="600" fill="#0B57D0">Sent</text>
+
+  <!-- Step 2 Card inside Sent -->
+  <rect x="424" y="136" width="224" height="74" rx="10" fill="#FFFFFF" stroke="#C2D7FA" stroke-width="1.2" />
+  <circle cx="444" cy="160" r="10" fill="#1A73E8" />
+  <text x="444" y="164" text-anchor="middle" class="font-sans" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="462" y="164" class="font-sans" font-size="13.5" font-weight="600" fill="#1F1F1F">Channel matching</text>
+  <text x="440" y="191" class="font-sans" font-size="12" fill="#5F6368">Formats template per phone</text>
+
+  <!-- Step 3 Card inside Sent -->
+  <rect x="424" y="226" width="224" height="74" rx="10" fill="#FFFFFF" stroke="#F5D589" stroke-width="1.2" />
+  <circle cx="444" cy="250" r="10" fill="#B06000" />
+  <text x="444" y="254" text-anchor="middle" class="font-sans" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="462" y="254" class="font-sans" font-size="13.5" font-weight="600" fill="#1F1F1F">Backup delivery</text>
+  <text x="440" y="281" class="font-sans" font-size="12" fill="#5F6368">Retries via SMS if offline</text>
+
+  <!-- ======================================================================= -->
+  <!-- PARALLEL DELIVERY RAILS TO CUSTOMERS (ZERO CROSSINGS)                   -->
+  <!-- ======================================================================= -->
+
+  <!-- Rail 2A: Ana Primary WhatsApp (y = 150) -->
+  <line x1="668" y1="150" x2="840" y2="150" stroke="#188038" stroke-width="2" marker-end="url(#arrow-green)" />
+
+  <!-- Rail 3: Ana Backup SMS if offline (y = 190) -->
+  <line x1="668" y1="190" x2="840" y2="190" stroke="#B06000" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-amber)" />
+  <rect x="692" y="198" width="98" height="24" rx="12" fill="#FEF9EB" stroke="#F5D589" stroke-width="1" />
+  <circle cx="705" cy="210" r="8" fill="#B06000" />
+  <text x="705" y="213.5" text-anchor="middle" class="font-sans" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="720" y="214" class="font-sans" font-size="12" font-weight="600" fill="#8F4B00">If offline</text>
+
+  <!-- Rail 2B: David Primary RCS or SMS (y = 277) -->
+  <line x1="668" y1="277" x2="840" y2="277" stroke="#1A73E8" stroke-width="2" marker-end="url(#arrow-blue)" />
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 3: CUSTOMER PHONES (ANA & DAVID)                                 -->
+  <!-- ======================================================================= -->
+  <g filter="url(#m3-elev-1)">
+    <rect x="812" y="68" width="280" height="256" rx="16" fill="#FFFFFF" stroke="#C4C7C5" stroke-width="1.5" />
+  </g>
+  <text x="828" y="93" class="font-sans" font-size="13.5" font-weight="600" fill="#5F6368">Customer phones</text>
+
+  <!-- Ana (Sao Paulo) -->
+  <rect x="828" y="105" width="248" height="109" rx="10" fill="#F8FAFD" stroke="#DFE3EB" stroke-width="1" />
+  <text x="842" y="125" class="font-sans" font-size="13" font-weight="600" fill="#1F1F1F">Ana · São Paulo</text>
+
+  <rect x="842" y="134" width="220" height="32" rx="7" fill="#F4FBF6" stroke="#A8DAB5" stroke-width="1" />
+  <rect x="842" y="134" width="6" height="32" rx="3" fill="#188038" />
+  <text x="858" y="154" class="font-sans" font-size="12" font-weight="600" fill="#137333">WhatsApp · Branded button</text>
+
+  <rect x="842" y="174" width="220" height="32" rx="7" fill="#FEF9EB" stroke="#F5D589" stroke-width="1" />
+  <rect x="842" y="174" width="6" height="32" rx="3" fill="#B06000" />
+  <text x="858" y="194" class="font-sans" font-size="12" font-weight="600" fill="#8F4B00">SMS · Plain-text backup</text>
+
+  <!-- David (Chicago) -->
+  <rect x="828" y="226" width="248" height="84" rx="10" fill="#F8FAFD" stroke="#DFE3EB" stroke-width="1" />
+  <text x="842" y="247" class="font-sans" font-size="13" font-weight="600" fill="#1F1F1F">David · Chicago</text>
+
+  <rect x="842" y="260" width="220" height="34" rx="7" fill="#F3F7FE" stroke="#A8C7FA" stroke-width="1" />
+  <rect x="842" y="260" width="6" height="34" rx="3" fill="#1A73E8" />
+  <text x="858" y="281" class="font-sans" font-size="12" font-weight="600" fill="#0B57D0">RCS or SMS · Verified badge</text>
+
+  <!-- ======================================================================= -->
+  <!-- STEP 4: LIVE DELIVERY CONFIRMATION                                      -->
+  <!-- ======================================================================= -->
+  <path d="M 952 324 L 952 362 Q 952 374 940 374 L 136 374 Q 124 374 124 362 L 124 326"
+        fill="none" stroke="#7627BB" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-purple)" />
+  <line x1="536" y1="324" x2="536" y2="357" stroke="#7627BB" stroke-width="1.6" stroke-dasharray="4 3" />
+
+  <rect x="260" y="357" width="392" height="34" rx="17" fill="#F3E8FD" stroke="#C58AF9" stroke-width="1.2" />
+  <circle cx="278" cy="374" r="10" fill="#7627BB" />
+  <text x="278" y="378" text-anchor="middle" class="font-sans" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="298" y="378" class="font-sans" font-size="12.5" font-weight="600" fill="#681DA8">Live delivery confirmation (Webhook &amp; Dashboard)</text>
+
+  <!-- ======================================================================= -->
+  <!-- MATERIAL LEGEND FOOTER                                                  -->
+  <!-- ======================================================================= -->
+  <line x1="36" y1="412" x2="1092" y2="412" stroke="#DFE3EB" stroke-width="1" />
+
+  <line x1="36" y1="434" x2="68" y2="434" stroke="#188038" stroke-width="2.5" />
+  <text x="78" y="438" class="font-sans" font-size="12" fill="#444746">Primary matched channel</text>
+
+  <line x1="276" y1="434" x2="308" y2="434" stroke="#B06000" stroke-width="2.5" stroke-dasharray="6 4" />
+  <text x="318" y="438" class="font-sans" font-size="12" fill="#444746">Automatic SMS backup (if offline)</text>
+
+  <line x1="564" y1="434" x2="596" y2="434" stroke="#7627BB" stroke-width="2.5" stroke-dasharray="6 4" />
+  <text x="606" y="438" class="font-sans" font-size="12" fill="#444746">Live delivery confirmation</text>
+</svg>
