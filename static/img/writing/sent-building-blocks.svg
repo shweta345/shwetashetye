@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="368" viewBox="0 0 1040 368" role="img" aria-labelledby="comp-title comp-desc">
+  <title id="comp-title">Sent components</title>
+  <desc id="comp-desc">Material Design block diagram showing how Sent Dashboard and Official SDKs and API connect to Sender Profiles, Templates, Contacts, and Routing and compliance inside Sent, deliver across WhatsApp, RCS, MMS, SMS, and Voice, and report status through Webhooks and Activities.</desc>
+
+  <defs>
+    <style>
+      .font-sans {
+        font-family: 'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+    </style>
+
+    <filter id="m3-card-shadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#1F1F1F" flood-opacity="0.07" />
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1F1F1F" flood-opacity="0.04" />
+    </filter>
+
+    <filter id="m3-primary-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#0B57D0" flood-opacity="0.09" />
+    </filter>
+
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1A73E8" />
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7627BB" />
+    </marker>
+  </defs>
+
+  <!-- Material 3 Surface Container Lowest -->
+  <rect x="1" y="1" width="1038" height="366" rx="16" fill="#F8FAFD" stroke="#DFE3EB" stroke-width="1.5" />
+
+  <!-- Diagram Title (No Byline) -->
+  <text x="36" y="38" class="font-sans" font-size="17" font-weight="600" fill="#1F1F1F">Sent components</text>
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 1: ENTRY POINTS                                                  -->
+  <!-- ======================================================================= -->
+
+  <!-- Top Card: Sent Dashboard -->
+  <g filter="url(#m3-card-shadow)">
+    <rect x="36" y="64" width="180" height="92" rx="12" fill="#FFFFFF" stroke="#C4C7C5" stroke-width="1.5" />
+  </g>
+  <rect x="52" y="78" width="30" height="30" rx="8" fill="#E8F0FE" />
+  <rect x="59" y="85" width="6.5" height="6.5" rx="1.2" fill="none" stroke="#1967D2" stroke-width="1.5" />
+  <rect x="68" y="85" width="6.5" height="6.5" rx="1.2" fill="none" stroke="#1967D2" stroke-width="1.5" />
+  <rect x="59" y="94" width="15.5" height="6.5" rx="1.2" fill="none" stroke="#1967D2" stroke-width="1.5" />
+  <text x="52" y="134" class="font-sans" font-size="14" font-weight="600" fill="#1F1F1F">Sent Dashboard</text>
+
+  <!-- Bottom Card: Official SDKs & API -->
+  <g filter="url(#m3-card-shadow)">
+    <rect x="36" y="176" width="180" height="92" rx="12" fill="#FFFFFF" stroke="#C4C7C5" stroke-width="1.5" />
+  </g>
+  <rect x="52" y="190" width="30" height="30" rx="8" fill="#E8F0FE" />
+  <path d="M61 201l-3.5 4 3.5 4m12-8l3.5 4-3.5 4m-7 1.5l2-11" fill="none" stroke="#1967D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="52" y="246" class="font-sans" font-size="14" font-weight="600" fill="#1F1F1F">Official SDKs &amp; API</text>
+
+  <!-- Connectors: Entry Points -> Sent Platform -->
+  <line x1="216" y1="110" x2="266" y2="110" stroke="#1A73E8" stroke-width="2" marker-end="url(#arr-blue)" />
+  <line x1="216" y1="222" x2="266" y2="222" stroke="#1A73E8" stroke-width="2" marker-end="url(#arr-blue)" />
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 2: SENT PLATFORM CORE                                            -->
+  <!-- ======================================================================= -->
+  <g filter="url(#m3-primary-shadow)">
+    <rect x="268" y="56" width="508" height="224" rx="16" fill="#EDF2FA" stroke="#1A73E8" stroke-width="2" />
+  </g>
+  <text x="290" y="82" class="font-sans" font-size="13.5" font-weight="600" fill="#0B57D0">Sent platform</text>
+
+  <!-- Component 1: Sender Profiles -->
+  <rect x="290" y="96" width="196" height="48" rx="10" fill="#FFFFFF" stroke="#C2D7FA" stroke-width="1.2" />
+  <circle cx="310" cy="120" r="4" fill="#1A73E8" />
+  <text x="324" y="125" class="font-sans" font-size="14" font-weight="600" fill="#1F1F1F">Sender Profiles</text>
+
+  <!-- Component 2: Templates -->
+  <rect x="290" y="154" width="196" height="48" rx="10" fill="#FFFFFF" stroke="#C2D7FA" stroke-width="1.2" />
+  <circle cx="310" cy="178" r="4" fill="#1A73E8" />
+  <text x="324" y="183" class="font-sans" font-size="14" font-weight="600" fill="#1F1F1F">Templates</text>
+
+  <!-- Component 3: Contacts -->
+  <rect x="290" y="212" width="196" height="48" rx="10" fill="#FFFFFF" stroke="#C2D7FA" stroke-width="1.2" />
+  <circle cx="310" cy="236" r="4" fill="#1A73E8" />
+  <text x="324" y="241" class="font-sans" font-size="14" font-weight="600" fill="#1F1F1F">Contacts</text>
+
+  <!-- Merge Connectors -> Routing and compliance -->
+  <path d="M 486 120 L 508 120 Q 514 120 514 126 L 514 178" fill="none" stroke="#1A73E8" stroke-width="1.6" />
+  <line x1="486" y1="178" x2="538" y2="178" stroke="#1A73E8" stroke-width="1.6" marker-end="url(#arr-blue)" />
+  <path d="M 486 236 L 508 236 Q 514 236 514 230 L 514 178" fill="none" stroke="#1A73E8" stroke-width="1.6" />
+
+  <!-- Component 4: Routing and compliance -->
+  <rect x="540" y="96" width="214" height="164" rx="12" fill="#FFFFFF" stroke="#1A73E8" stroke-width="1.6" />
+  <rect x="629" y="122" width="36" height="36" rx="10" fill="#D3E3FD" />
+  <circle cx="641" cy="140" r="2.8" fill="#0B57D0" />
+  <circle cx="653" cy="133" r="2.6" fill="#0B57D0" />
+  <circle cx="653" cy="147" r="2.6" fill="#0B57D0" />
+  <path d="M643.5 138.5 L650.5 134.5 M643.5 141.5 L650.5 145.5" stroke="#0B57D0" stroke-width="1.7" stroke-linecap="round" />
+  <text x="647" y="184" text-anchor="middle" class="font-sans" font-size="14.5" font-weight="600" fill="#0B57D0">Routing and</text>
+  <text x="647" y="204" text-anchor="middle" class="font-sans" font-size="14.5" font-weight="600" fill="#0B57D0">built-in compliance</text>
+
+  <!-- Fan-out Connector: Sent Platform -> Channels -->
+  <line x1="776" y1="178" x2="804" y2="178" stroke="#1A73E8" stroke-width="2" />
+  <path d="M 804 178 L 804 114 Q 804 108 810 108 L 846 108" fill="none" stroke="#1A73E8" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <path d="M 804 178 L 804 149 Q 804 143 810 143 L 846 143" fill="none" stroke="#1A73E8" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <line x1="804" y1="178" x2="846" y2="178" stroke="#1A73E8" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <path d="M 804 178 L 804 207 Q 804 213 810 213 L 846 213" fill="none" stroke="#1A73E8" stroke-width="1.8" marker-end="url(#arr-blue)" />
+  <path d="M 804 178 L 804 242 Q 804 248 810 248 L 846 248" fill="none" stroke="#1A73E8" stroke-width="1.8" marker-end="url(#arr-blue)" />
+
+  <!-- ======================================================================= -->
+  <!-- COLUMN 3: CHANNELS                                                      -->
+  <!-- ======================================================================= -->
+  <g filter="url(#m3-card-shadow)">
+    <rect x="832" y="56" width="172" height="224" rx="16" fill="#FFFFFF" stroke="#C4C7C5" stroke-width="1.5" />
+  </g>
+  <text x="848" y="81" class="font-sans" font-size="13.5" font-weight="600" fill="#1F1F1F">Channels</text>
+
+  <!-- WhatsApp (cy = 108) -->
+  <rect x="848" y="94" width="140" height="28" rx="7" fill="#F4FBF6" stroke="#A8DAB5" stroke-width="1" />
+  <rect x="848" y="94" width="6" height="28" rx="3" fill="#188038" />
+  <text x="864" y="113" class="font-sans" font-size="13" font-weight="600" fill="#137333">WhatsApp</text>
+
+  <!-- RCS (cy = 143) -->
+  <rect x="848" y="129" width="140" height="28" rx="7" fill="#F3F7FE" stroke="#A8C7FA" stroke-width="1" />
+  <rect x="848" y="129" width="6" height="28" rx="3" fill="#1A73E8" />
+  <text x="864" y="148" class="font-sans" font-size="13" font-weight="600" fill="#0B57D0">RCS</text>
+
+  <!-- MMS (cy = 178) -->
+  <rect x="848" y="164" width="140" height="28" rx="7" fill="#F0FAFC" stroke="#9ADAE3" stroke-width="1" />
+  <rect x="848" y="164" width="6" height="28" rx="3" fill="#007B83" />
+  <text x="864" y="183" class="font-sans" font-size="13" font-weight="600" fill="#00636B">MMS</text>
+
+  <!-- SMS (cy = 213) -->
+  <rect x="848" y="199" width="140" height="28" rx="7" fill="#FEF9EB" stroke="#F5D589" stroke-width="1" />
+  <rect x="848" y="199" width="6" height="28" rx="3" fill="#B06000" />
+  <text x="864" y="218" class="font-sans" font-size="13" font-weight="600" fill="#8F4B00">SMS</text>
+
+  <!-- Voice (cy = 248) -->
+  <rect x="848" y="234" width="140" height="28" rx="7" fill="#F6F3FE" stroke="#D7AEFB" stroke-width="1" />
+  <rect x="848" y="234" width="6" height="28" rx="3" fill="#7627BB" />
+  <text x="864" y="253" class="font-sans" font-size="13" font-weight="600" fill="#681DA8">Voice</text>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM FEEDBACK COMPONENT: WEBHOOKS AND ACTIVITIES                      -->
+  <!-- ======================================================================= -->
+  <path d="M 918 280 L 918 312 Q 918 324 906 324 L 138 324 Q 126 324 126 312 L 126 270"
+        fill="none" stroke="#7627BB" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr-purple)" />
+  <line x1="522" y1="280" x2="522" y2="306" stroke="#7627BB" stroke-width="1.6" stroke-dasharray="4 3" />
+
+  <rect x="404" y="306" width="236" height="36" rx="18" fill="#F3E8FD" stroke="#C58AF9" stroke-width="1.2" />
+  <text x="522" y="329" text-anchor="middle" class="font-sans" font-size="13.5" font-weight="600" fill="#681DA8">Webhooks and Activities</text>
+</svg>
