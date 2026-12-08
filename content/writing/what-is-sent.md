@@ -3,6 +3,8 @@ title: "What is Sent?"
 date: "2026-12-08"
 description: "A product overview rewrite of the What is Sent documentation page, featuring Material Design 3 architecture and workflow diagrams."
 tags: ["technical-writing", "information-architecture", "diagrams", "docs-redesign"]
+build:
+  list: never
 ---
 
 Sent is a unified messaging platform that lets your product send SMS, MMS, RCS, and WhatsApp messages, along with programmable voice calls, through a single integration.
