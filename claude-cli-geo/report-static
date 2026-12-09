@@ -1,0 +1,41 @@
+# GEO/AEO check: sample_page.md
+
+Mode: static
+
+Findings: 0 errors, 5 warnings, 2 info.
+Fan-out coverage: 4 covered, 2 partial, 4 gaps or unknown (of 10 queries).
+
+## Query fan-out coverage
+
+| Type | Query | Status | Evidence | Gap | Method |
+|---|---|---|---|---|---|
+| branded | what is Acme Notes | covered | definition sentence found early |  | static |
+| branded | how does Acme Notes work | gap |  | terms not on page: work | static |
+| branded | Acme Notes create notes with an API | covered | best section: "How do I create a note?" (100% of terms) |  | static |
+| branded | Acme Notes vs alternatives | gap |  | terms not on page: alternatives | static |
+| branded | how to get started with Acme Notes | gap |  | terms not on page: get, started | static |
+| non-branded | what is create notes with an API | covered | best section: "How do I create a note?" (100% of terms) |  | static |
+| non-branded | how to create notes with an API | covered | best section: "How do I create a note?" (100% of terms) |  | static |
+| non-branded | create notes with an API step by step | partial | best section: "How do I create a note?" (67% of terms) | terms not on page: step | static |
+| non-branded | create notes with an API best practices | partial | best section: "How do I create a note?" (50% of terms) | terms not on page: best, practices | static |
+| non-branded | create notes with an API common errors and fixes | gap | best section: "How do I create a note?" (40% of terms) | terms not on page: common, errors, fixes | static |
+
+## Findings
+
+| Severity | Source | Category | Line | Issue | Fix | Basis |
+|---|---|---|---|---|---|---|
+| warning | rule | freshness |  | Last updated 2024-01-15 (35 months ago). | Review for accuracy and update the date only if content was actually checked. | Google + Ahrefs |
+| warning | rule | clarity |  | Vague link text: "here". | Describe the destination in the link text. | Google (helpful structure) |
+| warning | rule | accessibility |  | Image has no alt text: images/response.png. | Add a short description. | Google (image SEO) |
+| warning | rule | aeo | 14 | The answer under "How do I create a note?" is not stated up front (first paragraph is 97 words). | Lead with a one or two sentence answer, then add detail. | Ahrefs |
+| warning | rule | clarity | 16 | Paragraph is 97 words long. | Split it or turn steps into a list. | Ahrefs + Google |
+| info | rule | content | 8 | Stock or promotional phrasing: in today's fast-paced, fast-paced digital, leveraging, unlock, cutting-edge, seamless, unparalleled. | Replace with a specific, checkable statement. | Google (non-commodity content) |
+| info | rule | structure | 10 | Generic heading "Overview". | Use a descriptive heading that says what the section answers. | Google (organize for readers) |
+
+## Notes
+
+- Not checked on purpose: llms.txt files, special AI markup, content chunking, rewriting for AI, and third-party mentions. Google's guide says Search does not need or use the first three, and that seeking inauthentic mentions is not effective.
+- The fan-out set is used to test whether this page covers related questions. Do not publish one page per fan-out query: Google's guide says doing that to manipulate results violates its scaled content abuse policy.
+- Off-page GEO work (earning mentions, YouTube and Reddit presence, tracking AI visibility with tools like Ahrefs Brand Radar) cannot be checked from a single page file.
+- Static fan-out queries are templated, and static coverage is lexical, so it misses synonyms. Use --mode llm for a semantic judgement.
+- These are heuristics drawn from two sources, not ranking factors or guarantees.

@@ -1,0 +1,46 @@
+# GEO/AEO check: using_the_messages_api.md
+
+Mode: llm (model: claude-sonnet-5-5)
+
+Findings: 0 errors, 6 warnings, 6 info.
+Fan-out coverage: 9 covered, 1 partial, 0 gaps or unknown (of 10 queries).
+
+## Query fan-out coverage
+
+| Type | Query | Status | Evidence | Gap | Method |
+|---|---|---|---|---|---|
+| branded | Anthropic Messaging API basic request example in Python | answered | message = anthropic.Anthropic().messages.create( model="claude-opus-5-5", max_tokens=1024, messages=[{"role": "user", "content": "Hello, Claude"}], | The snippet omits `import anthropic`, so it isn't fully copy-paste runnable. | claude |
+| branded | How to maintain multi-turn conversations with the Anthropic Messaging API | answered | you send the full conversation history with each request. To continue a conversation, add the response's `content` to `messages` as an `assistant` message. |  | claude |
+| branded | Anthropic Messaging API vs Claude Managed Agents differences | answered | Direct model prompting access \| Pre-built, configurable agent harness that runs in managed infrastructure | The comparison is brief: only two rows and no detail on tradeoffs such as pricing, latency, or tool support. | claude |
+| branded | Does the Anthropic Messaging API support temperature and top_p on Claude 4.7 models? | answered | The `temperature`, `top_p`, and `top_k` sampling parameters are not supported on Claude 4.7 and later models |  | claude |
+| branded | Anthropic Messaging API ZDR and HIPAA eligibility | answered | Data handling:** ZDR eligible \| HIPAA eligible | The ZDR note says it "Excludes Covered Models" without defining that term or linking to details. | claude |
+| non-branded | How to send images in a Claude API request | answered | You can supply images using the `base64`, `url`, or `file` source types. | No example for the `file` source type. Image size and count limits are only covered by a link to the Vision guide. | claude |
+| non-branded | Why does the Claude API return a 400 error for temperature or top_k parameters? | answered | Setting them to a non-default value returns a 400 error, and starting with `2026-10-21` any value does. |  | claude |
+| non-branded | How to prefill an assistant response in Claude and what alternatives exist | answered | A prefill is text that you write in an `assistant` message and put last in `messages`. |  | claude |
+| non-branded | What does stop_reason refusal and stop_details mean in a Claude API response? | partial | Refusal responses (`stop_reason: "refusal"`) also include a `stop_details` object identifying the policy category that triggered the refusal | The field reference and example handling are deferred to another page. Only a brief handling note appears here. | claude |
+| non-branded | Is the Claude messages endpoint stateless and how do you pass conversation history? | answered | By default, the Messages API is stateless, so you send the full conversation history with each request. |  | claude |
+
+## Findings
+
+| Severity | Source | Category | Line | Issue | Fix | Basis |
+|---|---|---|---|---|---|---|
+| warning | rule | geo |  | The first 150 words never state what "Anthropic Messaging API" is or does. | Add a plain, factual definition sentence early. | Ahrefs (clear, factual descriptions) |
+| warning | rule | geo |  | "Anthropic Messaging API" does not appear in the H1 or title. | Name the product or brand in the title so the entity is unambiguous. | Ahrefs |
+| warning | claude | accuracy-risk |  | The version and model scoping is dense and the two conditions are hard to tell apart. The "non-default value" versus "any value" behavior is ambiguous. Experts should verify it. (near: "not supported on Claude 4.7 and later models and Claude Mythos Preview, or on any model starting with API version `2026-10-21`") | Split it into a short table: model or API version, behavior for a non-default value, behavior for an omitted value. Link the migration guide. | LLM judgment |
+| warning | claude | accuracy-risk |  | Beta thread lifetime figures (5 minutes, 1 hour) are given with no link or section reference. Beta behavior may change, and the section is only half explained. (near: "Plan for a thread to expire 5 minutes after the last response that the API stored.") | Link to the threads documentation, label the numbers as beta, and explain how threads are created and used. | LLM judgment |
+| warning | claude | clarity |  | `httpx2` looks like a typo for `httpx`. Also, none of the snippets import `anthropic`, so the code won't run as written. (near: "import base64 import httpx2") | Use `import httpx` and add `import anthropic` to each snippet. Confirm that the package names are correct. | LLM judgment |
+| warning | claude | accuracy-risk |  | A long model list that will go stale is hard to check. It's unclear whether unlisted models reject mid-conversation system messages, and the table says "All models" elsewhere. (near: "This works on Claude Fable 5.2, Claude Mythos 5.2, Claude Fable 5.1, Claude Mythos 5.1") | State what happens on unsupported models (error or ignored). Link to a maintained compatibility table. | LLM judgment |
+| info | rule | aeo |  | No question-style headings. | If readers ask these questions, consider headings that mirror them and answer them explicitly. | Ahrefs |
+| info | rule | freshness |  | No publication or update date found. | Show a last-updated date, and keep it accurate. | Google + Ahrefs |
+| info | claude | clarity |  | The default-thinking behavior is surprising and unexplained. It also bears on the earlier statement that prefill with thinking enabled disables thinking. (near: "Thinking is on for the example's model even though the request has no `thinking` field.") | Say which models default to thinking on and how to turn it off. Link to the relevant docs. | LLM judgment |
+| info | claude | non-commodity |  | This is useful practical guidance, but most of the page is reference-style restatement. It has few tradeoffs, benchmarks, or recommendations drawn from real use. (near: "Unlike a prefill, a system prompt instruction doesn't guarantee how the response starts, so check the response's text in your code.") | Add guidance on when to pick each prefill alternative, with observed reliability or cost tradeoffs. | LLM judgment |
+| info | claude | answer-first |  | The prefill support rules are split across several bullets and a note, and they use "Claude 4.5 and earlier" and "All other models". The short answer to which models accept a prefill is buried. (near: "To check a model's status, see *Model deprecations*.") | Open the section with one sentence: prefill works only on Claude 4.5 and earlier models; newer models return a 400 error. | LLM judgment |
+| info | claude | entity-clarity |  | The table lists "All models" for each platform without variation, so it adds no information. Names such as "Claude Platform on AWS" versus "Amazon Bedrock" aren't distinguished. (near: "Availability requirements for Messages API are the same across all supported platforms:") | Replace the table with a sentence, or add the real differences in feature support, model IDs, and retirement schedules per platform. | LLM judgment |
+
+## Notes
+
+- Topic was derived from the H1 as "using the messages api". Pass --topic with a task or concept phrase (for example "create notes with an API") for better non-branded queries.
+- Not checked on purpose: llms.txt files, special AI markup, content chunking, rewriting for AI, and third-party mentions. Google's guide says Search does not need or use the first three, and that seeking inauthentic mentions is not effective.
+- The fan-out set is used to test whether this page covers related questions. Do not publish one page per fan-out query: Google's guide says doing that to manipulate results violates its scaled content abuse policy.
+- Off-page GEO work (earning mentions, YouTube and Reddit presence, tracking AI visibility with tools like Ahrefs Brand Radar) cannot be checked from a single page file.
+- These are heuristics drawn from two sources, not ranking factors or guarantees.
