@@ -18,6 +18,15 @@ ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Ma
   useCDN = false
   mainSections = ["writing"]
   customcss = ["css/site.css"]
+
+[params.goatcounter]
+  code = ""              # your GoatCounter subdomain, e.g. "shwetashetye" (from shwetashetye.goatcounter.com)
+
+[params.giscus]
+  repo = "shweta345/shwetashetye"
+  repoId = ""            # from https://giscus.app after enabling GitHub Discussions
+  category = "General"
+  categoryId = ""        # from https://giscus.app
   subtitle = "Technical writer. API documentation, docs-as-code, content engineering, and AI-assisted documentation workflows. "
 
 [[params.social]]
