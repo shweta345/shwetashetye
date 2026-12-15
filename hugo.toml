@@ -20,7 +20,7 @@ ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Ma
   customcss = ["css/site.css"]
 
 [params.goatcounter]
-  code = ""              # your GoatCounter subdomain, e.g. "shwetashetye" (from shwetashetye.goatcounter.com)
+  code = "shwetashetye"
 
 [params.giscus]
   repo = "shweta345/shwetashetye"
