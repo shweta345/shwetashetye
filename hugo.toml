@@ -24,9 +24,9 @@ ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Ma
 
 [params.giscus]
   repo = "shweta345/shwetashetye"
-  repoId = ""            # from https://giscus.app after enabling GitHub Discussions
+  repoId = "MDEwOlJlcG9zaXRvcnkzMjYxNzI4NzM="
   category = "General"
-  categoryId = ""        # from https://giscus.app
+  categoryId = "DIC_kwDOE3EAyc4DNhDS"
   subtitle = "Technical writer. API documentation, docs-as-code, content engineering, and AI-assisted documentation workflows. "
 
 [[params.social]]
