@@ -18,6 +18,15 @@ ignoreLogs = ['warning-goldmark-raw-html']  # allow <!-- vale --> comments in Ma
   useCDN = false
   mainSections = ["writing"]
   customcss = ["css/site.css"]
+
+[params.goatcounter]
+  code = "shwetashetye"
+
+[params.giscus]
+  repo = "shweta345/shwetashetye"
+  repoId = "MDEwOlJlcG9zaXRvcnkzMjYxNzI4NzM="
+  category = "General"
+  categoryId = "DIC_kwDOE3EAyc4DNhDS"
   subtitle = "Technical writer. API documentation, docs-as-code, content engineering, and AI-assisted documentation workflows. "
 
 [[params.social]]

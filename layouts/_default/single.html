@@ -30,6 +30,9 @@
           </nav>
         </div>
         {{ end }}
+        {{ if eq .Section "writing" }}
+          {{ partial "comments.html" . }}
+        {{ end }}
       </div>
     </div>
   </article>
