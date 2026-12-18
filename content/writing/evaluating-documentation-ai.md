@@ -96,6 +96,7 @@ One caveat that might be important to teams looking for automatic SDK sample gen
 ## 5. Agent readiness, `SKILL.md` pickup, custom drafting instructions, and style guide checks
 
 Configuring a site for [AI agent consumption](https://documentation.ai/solutions/ai-ready-documentation) requires almost zero manual setup:
+
 1. **`/llms.txt` by default:** Every site automatically publishes an `llms.txt` index at its root so LLMs and search agents discover clean Markdown structure instead of scraping heavy client-side HTML.
 2. **Dual Model Context Protocol (MCP) servers:** MCP is an open standard that lets AI assistants call external tools and data sources through structured endpoints instead of scraping HTML pages. Documentation.AI hosts both a **Reader MCP Server** (so a customer's Cursor or Claude Code session can query your live docs and OpenAPI schemas directly) and an **Authoring MCP Server** (`https://api.documentation.ai/mcp`) for your internal team.
 
@@ -112,6 +113,7 @@ Configuring a site for [AI agent consumption](https://documentation.ai/solutions
 ```
 
 Two caveats apply:
+
 - **Path scoping:** It looks specifically in `.documentation-ai/skills/assistant/<skill-name>/SKILL.md` to steer the site's reader Assistant. It does **not** automatically harvest `.agents/skills/` folders from an application codebase or host a public `/.well-known/skills/` registry for external CLI installation.
 - **Global vs. skill-level assistant rules:** Under `Settings -> AI Assistant -> Controls` ([AI Assistant](https://documentation.ai/docs/ai/ai-assistant)), you also get a global **Custom Instructions** box (capped at **500 words**) applied to every reader answer for baseline tone and fallback rules, keeping specialized workflows modular inside `SKILL.md` files.
 
@@ -134,6 +136,7 @@ For product analytics pipelines, you can configure **Google Analytics 4** (`meas
 ### Bringing in the CI/CD loop and supported tools
 
 Event-driven **[Automations](https://documentation.ai/docs/ai/automations)** run on two primary CI/CD triggers:
+
 - **Pull request merge triggers:** Merging an engineering code PR in **GitHub** or **GitLab** automatically kicks off *Documentation Update from Code*, *API Sync from Code*, or *Style Guide Enforcement* jobs, opening a companion docs branch with proposed updates and a preview build.
 - **Scheduled triggers:** Daily, weekly, or monthly runs for broken-link audits, grammar checks, and content hygiene.
 - **Supported ecosystem connectors:** **GitHub, GitLab, Jira, Confluence, Linear, Notion, HubSpot, Intercom, Plain, and Slack**, plus a REST API authenticated with `dai_` keys. *(Teams on Bitbucket should note it is not listed as a native Git provider.)*
