@@ -12,5 +12,3 @@ article ul, article ol { margin: 0.75rem 0 1rem; padding-left: 1.5rem; }
 article ul { list-style: disc; }
 article ul li, article ol li { font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; text-indent: 0; margin-bottom: 0.55rem; line-height: 1.6; }
 article ul > li::before { content: none; }
-article h1, article h2, article h3, article h4, article h5, article h6 { font-family: 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 700; }
-article h1::before, article h2::before, article h3::before, article h4::before, article h5::before, article h6::before { content: none; }
